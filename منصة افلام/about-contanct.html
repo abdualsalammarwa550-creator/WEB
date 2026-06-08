@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سينما الأسطورة | من نحن & تواصل معنا</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        /* تنسيقات مخصصة لتوزيع الأقسام */
+        .grid-two-cols {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-top: 120px; /* مسافة للـ Navbar */
+            margin-bottom: 60px;
+        }
+
+        .info-card {
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: var(--shadow);
+        }
+
+        .info-card h2 {
+            margin-bottom: 20px;
+        }
+
+        .about-text {
+            color: var(--text-muted);
+            line-height: 1.8;
+            font-size: 1.05rem;
+            margin-bottom: 20px;
+        }
+
+        .features-list {
+            list-style: none;
+            margin-top: 15px;
+        }
+
+        .features-list li {
+            margin-bottom: 12px;
+            color: var(--text-main);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .features-list li i {
+            color: var(--primary-gold);
+        }
+
+        /* تنسيقات نموذج التواصل */
+        .contact-form .form-group {
+            margin-bottom: 18px;
+            text-align: right;
+        }
+
+        .contact-form label {
+            display: block;
+            margin-bottom: 8px;
+            color: var(--primary-gold);
+            font-weight: 600;
+        }
+
+        .contact-input {
+            width: 100%;
+            padding: 12px;
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid var(--glass-border);
+            border-radius: 8px;
+            color: var(--text-main);
+            font-family: 'Cairo', sans-serif;
+            transition: var(--transition);
+        }
+
+        .contact-input:focus {
+            outline: none;
+            border-color: var(--primary-gold);
+            background: rgba(255, 255, 255, 0.08);
+        }
+
+        textarea.contact-input {
+            resize: vertical;
+            min-height: 90px;
+        }
+
+        /* شاشة الهواتف (Responsive) */
+        @media (max-width: 768px) {
+            .grid-two-cols {
+                grid-template-columns: 1fr;
+                margin-top: 100px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">سينما <span>الأسطورة</span></a>
+            <div class="nav-links">
+                <a href="index.html">الرئيسية</a>
+                <a href="index.html#movies-section">الأفلام</a>
+                <a href="admin.html">إضافة فيلم جديد</a>
+                <a href="about-contact.html" class="active">من نحن & تواصل معنا</a>
+            </div>
+            <div class="nav-icons">
+                <a href="watchlist.html" class="cart-icon">
+                    <i class="fa-solid fa-bookmark"></i>
+                    <span class="cart-count">0</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container grid-two-cols">
+        
+        <section class="info-card">
+            <h2 class="section-title" style="text-align: right;">من <span>نحن؟</span></h2>
+            <p class="about-text">
+                مرحباً بكم في <strong>منصة سينما الأسطورة</strong>، وجهتكم الرقمية الأولى لعشاق الفن السابع والترفيه المنزلي الراقي. نحن نسعى لتقديم تجربة سينمائية متكاملة ومبهرة بصرياً تتيح للمستخدمين استكشاف أحدث عروض الأفلام العالمية بكل سلاسة.
+                </p>
+            <p class="about-text">
+                تم تصميم وتطوير هذه المنصة باستخدام أحدث تقنيات الويب وبتنسيقات فريدة تعتمد على واجهات المستخدم العصرية لضمان أعلى مستويات الأداء والأناقة.
+            </p>
+            
+            <h3 style="color: var(--primary-gold); margin-top: 25px; font-size: 1.2rem;">رؤيتنا ومميزاتنا:</h3>
+            <ul class="features-list">
+                <li><i class="fa-solid fa-circle-check"></i> واجهة مستخدم مظلمة وفاخرة مريحة للعين السينمائية.</li>
+                <li><i class="fa-solid fa-circle-check"></i> نظام بحث وتصفية ذكي وسريع للمنتجات والأفلام.</li>
+                <li><i class="fa-solid fa-circle-check"></i> إمكانية إدارة قائمة المشاهدة الخاصة بك وحفظ المفضلات.</li>
+                <li><i class="fa-solid fa-circle-check"></i> لوحة تحكم متكاملة لإضافة وتحديث العروض ديناميكياً.</li>
+            </ul>
+        </section>
+
+        <section class="info-card">
+            <h2 class="section-title" style="text-align: right;">تواصل <span>معنا</span></h2>
+            <p class="about-text" style="margin-bottom: 25px;">
+                لديك استفسار أو اقتراح لتطوير المنصة؟ يسعدنا جداً تواصلك معنا من خلال تعبئة النموذج أدناه:
+            </p>
+
+            <form class="contact-form" onsubmit="event.preventDefault(); alert('شكرًا لتواصلك معنا! تم إرسال رسالتك بنجاح.'); this.reset();">
+                <div class="form-group">
+                    <label><i class="fa-solid fa-user"></i> الاسم الكريم:</label>
+                    <input type="text" class="contact-input" required placeholder="أدخل اسمك هنا...">
+                </div>
+
+                <div class="form-group">
+                    <label><i class="fa-solid fa-envelope"></i> البريد الإلكتروني:</label>
+                    <input type="email" class="contact-input" required placeholder="name@example.com">
+                </div>
+
+                <div class="form-group">
+                    <label><i class="fa-solid fa-pen"></i> نص الرسالة:</label>
+                    <textarea class="contact-input" required placeholder="اكتب استفسارك أو رسالتك هنا..."></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary" style="width: 100%; padding: 12px; cursor: pointer; font-size: 1rem;">
+                    <i class="fa-solid fa-paper-plane" style="margin-left: 6px;"></i> إرسال الرسالة الآن
+                </button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer-bottom">
+            <p>&copy; 2026 سينما الأسطورة . جميع الحقوق محفوظة لـ مهندسة المستقبل </p>
+        </div>
+    </footer>
+
+    
+</body>
+</html>

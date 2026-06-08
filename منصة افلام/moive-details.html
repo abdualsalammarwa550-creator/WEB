@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سينما الأسطورة | تفاصيل الفيلم</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        /*تنسيقات  لترتيب تفاصيل الفيلم  */
+        .movie-details-wrapper {
+            display: flex;
+            gap: 40px;
+            margin-top: 120px; /* لمراعاة الهيدر الثابت */
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            backdrop-filter: blur(15px);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: var(--shadow);
+        }
+
+        .movie-poster-large {
+            flex: 1;
+            max-width: 350px;
+            border-radius: 12px;
+            border: 2px solid var(--glass-border);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+            object-fit: cover;
+            height: 500px;
+        }
+
+        .movie-info-content {
+            flex: 2;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .movie-meta {
+            display: flex;
+            gap: 20px;
+            margin: 15px 0;
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        .movie-meta span i {
+            color: var(--primary-gold);
+            margin-left: 5px;
+        }
+
+        .plot-text {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin: 20px 0;
+            color: var(--text-main);
+        }
+
+        .cast-section {
+            margin-top: 10px;
+            margin-bottom: 30px;
+        }
+
+        .cast-title {
+            color: var(--primary-gold);
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .action-buttons {
+            display: flex;
+            gap: 15px;
+        }
+
+        /* متوافق مع شاشة الموبايل (Responsive) */
+        @media (max-width: 768px) {
+            .movie-details-wrapper {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+                padding: 20px;
+            }
+            .movie-poster-large {
+                max-width: 100%;
+                height: auto;
+            }
+            .movie-meta {
+                justify-content: center;
+            }
+            .action-buttons {
+                flex-direction: column;
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+    <div class="nav-container">
+        <a href="index.html" class="logo">سينما <span>الأسطورة</span></a>
+        
+        <div class="nav-links">
+            <a href="index.html" class="nav-item">الرئيسية</a>
+            <a href="index.html#movies-section" class="nav-item">المنتجات (الأفلام)</a>
+            <a href="admin.html" class="nav-item">إضافة فيلم جديد</a>
+            <a href="#" class="nav-item">من نحن</a>
+            <a href="#" class="nav-item">تواصل معنا</a>
+        </div>
+        
+        <div class="nav-icons">
+            <a href="watchlist.html" class="cart-icon">
+                <i class="fa-solid fa-bookmark"></i>
+                <span class="cart-count">0</span>
+            </a>
+        </div>
+    </div>
+</nav>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">سينما <span>الأسطورة</span></a>
+            <div class="nav-links">
+                <a href="index.html">الرئيسية</a>
+                <a href="index.html#movies-section" class="active">الأفلام</a>
+                <a href="admin.html">إضافة فيلم جديد</a>
+            </div>
+            <div class="nav-icons">
+                <a href="#" class="cart-icon">
+                    <i class="fa-solid fa-bookmark"></i>
+                    <span class="cart-count">0</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div id="movieDetailsContainer"></div>
+        <div class="movie-details-wrapper">
+            
+            <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?w=500&auto=format&fit=crop" alt="Interstellar" class="movie-poster-large" id="detailPoster">
+
+            <div class="movie-info-content">
+                <h1 style="font-size: 2.8rem; font-weight: 700;" id="detailTitle">Interstellar</h1>
+                
+                <div class="movie-meta">
+                    <span><i class="fa-solid fa-star"></i> <strong style="color: var(--text-main);" id="detailRating">8.6</strong> / 10</span>
+                    <span><i class="fa-solid fa-calendar"></i> <span id="detailYear">2014</span></span>
+                    <span><i class="fa-solid fa-clock"></i> <span id="detailDuration">169 دقيقة</span></span>
+                    <span><i class="fa-solid fa-film"></i> <span id="detailGenre">خيال علمي / دراما</span></span>
+                </div>
+
+                <hr style="border: 0; border-top: 1px solid var(--glass-border); margin: 10px 0;">
+
+                <p class="plot-text" id="detailPlot">
+                    في مستقبل قاحل حيث تعصف الأزمات البيئية بكوكب الأرض وتجعل الحياة عليه شبه مستحيلة، يُكلف طيار سابق في وكالة ناسا برحلة سرية وخطيرة عبر ثقب دودي تم اكتشافه حديثاً في الفضاء، باحثاً برفقة فريق من العلماء عن كوكب بديل يمكن أن يصبح موطناً جديداً لإنقاذ البشرية من الفناء الحتمي.
+                </p>
+
+                <div class="cast-section">
+                    <p class="cast-title">بطولة:</p>
+                    <p style="color: var(--text-muted);" id="detailCast">ماثيو ماكونهي، آن هاثاواي، جيسيكا تشاستين، مايكل كين</p>
+                </div>
+
+                <div class="action-buttons">
+                    <a href="#" class="btn btn-primary" style="flex: 2; text-align: center; font-size: 1.1rem;">
+                        <i class="fa-solid fa-play" style="margin-left: 8px;"></i> تشغيل الفيلم الآن
+                    </a>
+                    <button class="btn btn-outline" style="flex: 1; cursor: pointer; font-size: 1.1rem;">
+                        <i class="fa-solid fa-bookmark" style="margin-left: 8px;"></i> حفظ في المفضلة
+                    </button>
+                </div>
+
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="footer" style="margin-top: 60px;">
+        <div class="footer-bottom">
+            <p>&copy; 2026 سينما الأسطورة . جميع الحقوق محفوظة لـ مهندسة المستقبل </p>
+        </div>
+    </footer>
+
+</body>
+</html>

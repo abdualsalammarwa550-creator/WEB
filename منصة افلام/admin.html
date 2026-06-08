@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوحة التحكم | إضافة فيلم جديد</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        /* تنسيقات النموذج (Form) */
+        .form-wrapper {
+            max-width: 650px;
+            margin: 120px auto 60px auto;
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: var(--shadow);
+        }
+
+        .form-group {
+            margin-bottom: 22px;
+            text-align: right;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 9px;
+            color: var(--primary-gold);
+            font-weight: 600;
+            font-size: 1rem;
+        }
+
+        /*تنسيق حقول الإدخال  */
+        .form-input {
+            width: 100%;
+            padding: 14px;
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid var(--glass-border);
+            border-radius: 8px;
+            color: var(--text-main);
+            font-family: 'Cairo', sans-serif;
+            font-size: 0.95rem;
+            transition: var(--transition);
+        }
+
+        .form-input:focus {
+            outline: none;
+            border-color: var(--primary-gold);
+            background: rgba(255, 255, 255, 0.08);
+            box-shadow: 0 0 10px rgba(212, 175, 55, 0.1);
+        }
+
+        textarea.form-input {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        select.form-input {
+            cursor: pointer;
+        }
+
+        /* خيارات القائمة المنسدلة  */
+        select.form-input option {
+            background-color: #111;
+            color: var(--text-main);
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+    <div class="nav-container">
+        <a href="index.html" class="logo">سينما <span>الأسطورة</span></a>
+        
+        <div class="nav-links">
+            <a href="index.html" class="nav-item">الرئيسية</a>
+            <a href="index.html#movies-section" class="nav-item">المنتجات (الأفلام)</a>
+            <a href="admin.html" class="nav-item">إضافة فيلم جديد</a>
+            <a href="about-contanct.html" class="nav-item">من نحن</a>
+            <a href="about-contanct.html" class="nav-item">تواصل معنا</a>
+        </div>
+        
+        <div class="nav-icons">
+            <a href="watchlist.html" class="cart-icon">
+                <i class="fa-solid fa-bookmark"></i>
+                <span class="cart-count">0</span>
+            </a>
+        </div>
+    </div>
+</nav>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">سينما <span>الأسطورة</span></a>
+            <div class="nav-links">
+                <a href="index.html">الرئيسية</a>
+                <a href="index.html#movies-section">الأفلام</a>
+                <a href="admin.html" class="active">إضافة فيلم جديد</a>
+            </div>
+            <div class="nav-icons">
+                <a href="#" class="cart-icon">
+                    <i class="fa-solid fa-bookmark"></i>
+                    <span class="cart-count" id="navWatchlistCount">0</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div class="form-wrapper">
+            <h2 class="section-title" style="margin-bottom: 30px;">إضافة <span>فيلم سينمائي جديد</span></h2>
+            
+            <form id="movieForm">
+                <div class="form-group">
+                    <label for="movieTitle"><i class="fa-solid fa-clapperboard"></i> عنوان الفيلم:</label>
+                    <input type="text" id="movieTitle" class="form-input" required placeholder="مثال: Avatar: The Way of Water">
+                </div>
+
+                <div class="form-group">
+                    <label for="movieImg"><i class="fa-solid fa-image"></i> رابط بوستر الفيلم (Image URL):</label>
+                    <input type="url" id="movieImg" class="form-input" required placeholder="https://example.com/poster.jpg">
+                </div>
+
+                <div class="form-group">
+                    <label for="movieCategory"><i class="fa-solid fa-tags"></i> تصنيف الفيلم:</label>
+                    <select id="movieCategory" class="form-input" required>
+                        <option value="" disabled selected>اختر التصنيف...</option>
+                        <option value="خيال علمي">خيال علمي</option>
+                        <option value="أكشن">أكشن</option>
+                        <option value="غموض وتشويق">غموض وتشويق</option>
+                        <option value="دراما">دراما</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="moviePlot"><i class="fa-solid fa-align-right"></i> وصف الفيلم والقصة التشويقية:</label>
+                    <textarea id="moviePlot" class="form-input" required placeholder="اكتب هنا ملخصاً مشوقاً ومثيراً لجذب المشاهدين للفيلم..."></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary" style="width: 100%; padding: 15px; font-size: 1.1rem; cursor: pointer; margin-top: 10px;">
+                    <i class="fa-solid fa-cloud-arrow-up" style="margin-left: 8px;"></i> رفع وحفظ الفيلم في المنصة
+                </button>
+            </form>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-bottom">
+            <p>&copy; 2026 سينما الأسطورة . جميع الحقوق محفوظة لـ مهندسة المستقبل </p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

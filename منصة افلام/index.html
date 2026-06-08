@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سينما الأسطورة | منصة الأفلام الفاخرة</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+    <div class="nav-container">
+        <a href="index.html" class="logo">سينما <span>الأسطورة</span></a>
+        
+        <div class="nav-links">
+            <a href="index.html" class="nav-item">الرئيسية</a>
+            <a href="index.html#movies-section" class="nav-item">المنتجات (الأفلام)</a>
+            <a href="admin.html" class="nav-item">إضافة فيلم جديد</a>
+            <a href="about-contact.html" class="active">من نحن & تواصل معنا</a>
+            <!-- <a href="#" class="nav-item">من نحن</a>
+            <a href="#" class="nav-item">تواصل معنا</a> -->
+        </div>
+        
+        <div class="nav-icons">
+            <a href="watchlist.html" class="cart-icon">
+                <i class="fa-solid fa-bookmark"></i>
+                <span class="cart-count">0</span>
+            </a>
+        </div>
+    </div>
+</nav>
+       
+    <div class="filter-bar container"  style="margin-bottom: 40px;">
+    <div class="filter-wrapper" style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: space-between; align-items: center; background: var(--glass-bg); border: 1px solid var(--glass-border); padding: 15px 25px; border-radius: 12px; backdrop-filter: blur(10px);">
+        
+        <div class="filter-selects" style="display: flex; gap: 15px;">
+            <div class="select-box">
+                <select id="categoryFilter" style="background: #111; color: var(--text-main); border: 1px solid var(--glass-border); padding: 10px 20px; border-radius: 6px; font-family: 'Cairo', sans-serif; cursor: pointer; outline: none;">
+                    <option value="all">كل الفئات (الأنواع)</option>
+                    <option value="خيال علمي">خيال علمي</option>
+                    <option value="أكشن">أكشن</option>
+                    <option value="غموض وتشويق">غموض وتشويق</option>
+                    <option value="دراما">دراما</option>
+                </select>
+            </div>
+
+            <div class="select-box">
+                <select id="sortFilter" style="background: #111; color: var(--text-main); border: 1px solid var(--glass-border); padding: 10px 20px; border-radius: 6px; font-family: 'Cairo', sans-serif; cursor: pointer; outline: none;">
+                    <option value="latest">ترتيب حسب: الأحدث</option>
+                    <option value="oldest">ترتيب حسب: الأقدم</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="search-box" style="position: relative; min-width: 250px;">
+            <input type="text" id="movieSearch" placeholder="ابحث عن منتج أو فيلم..." style="width: 100%; background: rgba(255,255,255,0.05); color: var(--text-main); border: 1px solid var(--glass-border); padding: 10px 40px 10px 15px; border-radius: 6px; font-family: 'Cairo', sans-serif; outline: none;">
+            <i class="fa-solid fa-magnifying-glass" style="position: absolute; right: 15px; top: 50%; transform: translateY(-50%); color: var(--text-muted);"></i>
+        </div>
+        <main class="container" id="movies-section" style="margin-top: 30px; margin-bottom: 80px;">
+            <h2 class="section-title" style="text-align: right; color: #fff; margin-bottom: 30px; font-family: 'Cairo',sans-serif;">
+
+            </h2>
+            <div class="product-grid"></div>
+
+        </main>
+
+    </div>
+</div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">سينما <span>الأسطورة</span></a>
+            
+            <div class="nav-links">
+                <a href="index.html" class="active">الرئيسية</a>
+                <a href="#movies-section">الأفلام</a>
+                <a href="admin.html">إضافة فيلم جديد</a>
+            </div>
+
+            <div class="nav-icons">
+                <a href="#" class="cart-icon">
+                    <i class="fa-solid fa-bookmark"></i>
+                    <span class="cart-count">0</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="container" style="margin-top: 120px; margin-bottom: 50px;">
+        <div style="background: var(--glass-bg); border: 1px solid var(--glass-border); backdrop-filter: blur(10px); padding: 40px; border-radius: 12px; text-align: center; position: relative; overflow: hidden;">
+            <h1 class="section-title" style="font-size: 3rem; margin-bottom: 15px;">عالم من <span>السحر السينمائي</span> بانتظارك</h1>
+            <p style="color: var(--text-muted); font-size: 1.2rem; max-width: 700px; margin: 0 auto 30px auto;">
+                اكتشف أحدث الأفلام الحصرية، العروض الحائزة على جوائز الأوسكار، والقصص التي تحبس الأنفاس بتجربة بصرية فريدة.
+            </p>
+            <a href="#movies-section" class="btn btn-primary"><i class="fa-solid fa-play"></i> ابدأ المشاهدة الآن</a>
+        </div>
+    </header>
+
+    <main class="container" id="movies-section" style="margin-bottom: 80px;">
+        <h2 class="section-title">الأفلام <span>الأكثر شعبية وحبسًا للأنفاس</span></h2>
+        
+        <div class="product-grid">
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?w=500&auto=format&fit=crop" alt="Interstellar" class="product-img">
+                <div class="product-info">
+                    <h3 class="product-info h3">Interstellar</h3>
+                    <p style="color: var(--text-muted); font-size: 0.85rem; margin-bottom: 15px; height: 65px; overflow: hidden;">
+                        عندما تشرف الأرض على الفناء، يسافر فريق من رواد الفضاء عبر ثقب دودي في محاولة مستحيلة لإنقاذ البشرية والبقاء على قيد الحياة.
+                    </p>
+                    <a href="#" class="btn btn-primary" style="display: block; text-align: center;"><i class="fa-solid fa-ticket"></i> شاهد الآن</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1509198397868-475647b2a1e5?w=500&auto=format&fit=crop" alt="Inception" class="product-img">
+                <div class="product-info">
+                    <h3 class="product-info h3">Inception</h3>
+                    <p style="color: var(--text-muted); font-size: 0.85rem; margin-bottom: 15px; height: 65px; overflow: hidden;">
+                        لص محترف يسرق الأسرار القيمة من أعماق اللاوعي أثناء الجريمة داخل الأحلام، يُمنح فرصة أخيرة لاستعادة حياته عبر زرع فكرة داخل عقل هدف.
+                    </p>
+                    <a href="#" class="btn btn-primary" style="display: block; text-align: center;"><i class="fa-solid fa-ticket"></i> شاهد الآن</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1509114397022-ed747cca3f65?w=500&auto=format&fit=crop" alt="Shutter Island" class="product-img">
+                <div class="product-info">
+                    <h3 class="product-info h3">Shutter Island</h3>
+                    <p style="color: var(--text-muted); font-size: 0.85rem; margin-bottom: 15px; height: 65px; overflow: hidden;">
+                        مارشال أمريكي يسافر إلى مستشفى نفسي معزول على جزيرة للتحقيق في اختفاء مريضة، ليكتشف شبكة من الأكاذيب والغموض تقود نحو عقله.
+                    </p>
+                    <a href="#" class="btn btn-primary" style="display: block; text-align: center;"><i class="fa-solid fa-ticket"></i> شاهد الآن</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1514539079130-25950c84af65?w=500&auto=format&fit=crop" alt="Mad Max" class="product-img">
+                <div class="product-info">
+                    <h3 class="product-info h3">Mad Max: Fury Road</h3>
+                    <p style="color: var(--text-muted); font-size: 0.85rem; margin-bottom: 15px; height: 65px; overflow: hidden;">
+                        في عالم قاحل ومدمر، تتعاون امرأة متمردة مع متجول غامض للهرب من طاغية يسيطر على الموارد عبر مطاردة طويلة وحرب شوارع طاحنة.
+                    </p>
+                    <a href="#" class="btn btn-primary" style="display: block; text-align: center;"><i class="fa-solid fa-ticket"></i> شاهد الآن</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1533928298208-27ff66555d8d?w=500&auto=format&fit=crop" alt="The Batman" class="product-img">
+                <div class="product-info">
+                    <h3 class="product-info h3">The Batman</h3>
+                    <p style="color: var(--text-muted); font-size: 0.85rem; margin-bottom: 15px; height: 65px; overflow: hidden;">
+                        ينغمس بروس واين في العالم السفلي لمدينة غوثام لتعقب قاتل متسلسل يترك خلفه ألغازاً مشفرة تهدد بكشف فساد عائلته.
+                    </p>
+                    <a href="#" class="btn btn-primary" style="display: block; text-align: center;"><i class="fa-solid fa-ticket"></i> شاهد الآن</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=500&auto=format&fit=crop" alt="Skyfall" class="product-img">
+                <div class="product-info">
+                    <h3 class="product-info h3">No Time to Die</h3>
+                    <p style="color: var(--text-muted); font-size: 0.85rem; margin-bottom: 15px; height: 65px; overflow: hidden;">
+                        يجبر جيمس بوند على ترك تقاعده الهادئ عندما يطلب صديق قديم مساعدته لإنقاذ عالم مختطف، ليواجه خصماً يمتلك سلاحاً تكنولوجياً مدمراً.
+                    </p>
+                    <a href="#" class="btn btn-primary" style="display: block; text-align: center;"><i class="fa-solid fa-ticket"></i> شاهد الآن</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1478760329108-5c3ed9d495a0?w=500&auto=format&fit=crop" alt="The Prestige" class="product-img">
+                <div class="product-info">
+                    <h3 class="product-info h3">The Prestige</h3>
+                    <p style="color: var(--text-muted); font-size: 0.85rem; margin-bottom: 15px; height: 65px; overflow: hidden;">
+                        في القرن التاسع عشر بـلندن، يتحول التنافس الودي بين ساحرين استعراضيين إلى هوس قاتل وهوس بالتفوق يدمر كل ما يحيط بهما.
+                    </p>
+                    <a href="#" class="btn btn-primary" style="display: block; text-align: center;"><i class="fa-solid fa-ticket"></i> شاهد الآن</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1541252260730-0412e8e2108e?w=500&auto=format&fit=crop" alt="Ford v Ferrari" class="product-img">
+                <div class="product-info">
+                    <h3 class="product-info h3">Ford v Ferrari</h3>
+                    <p style="color: var(--text-muted); font-size: 0.85rem; margin-bottom: 15px; height: 65px; overflow: hidden;">
+                        القصة الحقيقية لمصمم سيارات أمريكي وسائق سباقات بريطاني جريء يتحديان قوانين الشركات لبناء سيارة سباق ثورية لهزيمة شركة فيراري.
+                    </p>
+                    <a href="#" class="btn btn-primary" style="display: block; text-align: center;"><i class="fa-solid fa-ticket"></i> شاهد الآن</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1511556532299-8f662fc26c06?w=500&auto=format&fit=crop" alt="Knives Out" class="product-img">
+                <div class="product-info">
+                    <h3 class="product-info h3">Knives Out</h3>
+                    <p style="color: var(--text-muted); font-size: 0.85rem; margin-bottom: 15px; height: 65px; overflow: hidden;">
+                        عندما يتوفى كاتب روائي ثري في ظروف غامضة داخل قصره، يُستدعى محقق ذكي وعبقري لتفكيك الخلافات العائلية الدامية والعثور على القاتل.
+                    </p>
+                    <a href="#" class="btn btn-primary" style="display: block; text-align: center;"><i class="fa-solid fa-ticket"></i> شاهد الآن</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=500&auto=format&fit=crop" alt="The Shawshank Redemption" class="product-img">
+                <div class="product-info">
+                    <h3 class="product-info h3">The Shawshank Redemption</h3>
+                    <p style="color: var(--text-muted); font-size: 0.85rem; margin-bottom: 15px; height: 65px; overflow: hidden;">
+                        محاسب بنكي يُحكم عليه بالسجن المؤبد لـجريمة لم يرتكبها، وعلى مدار سنوات ينجح في بث الأمل والصداقة داخل جدران السجن بطرق ملهمة.
+                    </p>
+                    <a href="#" class="btn btn-primary" style="display: block; text-align: center;"><i class="fa-solid fa-ticket"></i> شاهد الآن</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=500&auto=format&fit=crop" alt="The Revenant" class="product-img">
+                <div class="product-info">
+                    <h3 class="product-info h3">The Revenant</h3>
+                    <p style="color: var(--text-muted); font-size: 0.85rem; margin-bottom: 15px; height: 65px; overflow: hidden;">
+                        صياد يتعرض لهجوم شرس من دب بري ويتركه رفاقه ليموت في الغابة، فيصارع الطبيعة القاسية مستنداً إلى قوة إرادته بدافع الانتقام.
+                    </p>
+                    <a href="#" class="btn btn-primary" style="display: block; text-align: center;"><i class="fa-solid fa-ticket"></i> شاهد الآن</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1614728894747-a83421e2b9c9?w=500&auto=format&fit=crop" alt="The Martian" class="product-img">
+                <div class="product-info">
+                    <h3 class="product-info h3">The Martian</h3>
+                    <p style="color: var(--text-muted); font-size: 0.85rem; margin-bottom: 15px; height: 65px; overflow: hidden;">
+                        يُترك رائد فضاء بالخطأ على كوكب المريخ بعد عاصفة قوية، ليعتمد على ذكائه وعبقريته العلمية ليرسل إشارة للأرض تفيد بأنه لا يزال حياً.
+                    </p>
+                    <a href="#" class="btn btn-primary" style="display: block; text-align: center;"><i class="fa-solid fa-ticket"></i> شاهد الآن</a>
+                </div>
+            </div>
+
+        </div>
+    </main>
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div>
+                <h4 class="footer-col h4">سينما الأسطورة</h4>
+                <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 10px;">بوابتك الحصرية لتجربة سينمائية منزلية لا مثيل لها.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 سينما الأسطورة . جميع الحقوق محفوظة لـ مهندسة المستقبل </p>
+     
+
+    
+</body>
+</html>

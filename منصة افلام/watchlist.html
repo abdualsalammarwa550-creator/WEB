@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سينما الأسطورة | قائمة المشاهدة</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">سينما <span>الأسطورة</span></a>
+            <div class="nav-links">
+                <a href="index.html">الرئيسية</a>
+                <a href="index.html#movies-section">الأفلام</a>
+                <a href="admin.html">إضافة فيلم جديد</a>
+            </div>
+            <div class="nav-icons">
+                <a href="watchlist.html" class="cart-icon active">
+                    <i class="fa-solid fa-bookmark"></i>
+                    <span class="cart-count" id="watchlistCount">0</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container" style="margin-top: 120px; margin-bottom: 80px;">
+        <h2 class="section-title">قائمة <span>المشاهدة الخاصة بي</span></h2>
+        
+        <div class="product-grid" id="watchlistGrid">
+            <div id="emptyMessage" style="grid-column: 1 / -1; text-align: center; padding: 40px; background: var(--glass-bg); border: 1px solid var(--glass-border); border-radius: 12px;">
+                <i class="fa-regular fa-folder-open" style="font-size: 3rem; color: var(--primary-gold); margin-bottom: 15px;"></i>
+                <p style="color: var(--text-muted); font-size: 1.1rem;">لا توجد أفلام في قائمتك حالياً. تصفّح الرئيسية وأضف أفلامك المفضلة!</p>
+                <a href="index.html" class="btn btn-outline" style="margin-top: 15px; display: inline-block;">تصفح الأفلام</a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-bottom">
+            <p>&copy; 2026 سينما الأسطورة . جميع الحقوق محفوظة لـ مهندسة المستقبل </p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
